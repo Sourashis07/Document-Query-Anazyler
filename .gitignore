@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+client/node_modules/
+backend/__pycache__/
+backend/*.pyc
+
+# Environment variables
+.env
+client/.env
+backend/.env
+
+# Build outputs
+client/dist/
+client/build/
+
+# Logs
+*.log
+backend/query_logs.jsonl
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# SSL certificates
+ssl/
